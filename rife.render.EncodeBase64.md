@@ -10,14 +10,16 @@ Encodes a template value to [Base64](https://en.wikipedia.org/wiki/Base64).
 ## Sample
 
 ```html
+Plain: <!--v sample/--><br>
 Encoded: <!--v render:rife.render.EncodeBase64:sample/-->
 ```
 
 ```java
-template.setAttribute("sample", "The quick brown fox jumps over the lazy dog");
+template.setValue("sample", "The quick brown fox jumps over the lazy dog");
 ```
 
 ```plain
+Plain: The quick brown fox jumps over the lazy dog
 Encoded: VGhlIHF1aWNrIGJyb3duIGZveCBqdW1wcyBvdmVyIHRoZSBsYXp5IGRvZw==
 ```
 
