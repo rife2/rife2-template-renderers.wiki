@@ -24,8 +24,8 @@ template.setValue("sample", "The quick brown fox jumps over the lazy dog");
 
 Output
 
-```plain
-Plain: The quick brown fox jumps over the lazy dog
+```html
+Plain: The quick brown fox jumps over the lazy dog<br>
 Encoded: VGhlIHF1aWNrIGJyb3duIGZveCBqdW1wcyBvdmVyIHRoZSBsYXp5IGRvZw==
 ```
 
