@@ -1,5 +1,3 @@
-# rife.render.Uptime
-
 Renders the server uptime.
 
 ## Usage
