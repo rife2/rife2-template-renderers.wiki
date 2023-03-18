@@ -10,5 +10,5 @@ Return the current date in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) fo
 ### Sample
 
 ```plain
-17:11:33
+2023-03-18
 ```
