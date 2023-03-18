@@ -2,6 +2,8 @@ Shortens a template value using [is./gd](https://is.gd/).
 
 The value must a valid http or https URL.
 
+Based on [isgd-shorten](https://github.com/ethauvin/isgd-shorten)
+
 ## Usage
 
 ```plain
