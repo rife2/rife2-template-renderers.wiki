@@ -9,13 +9,19 @@ Capitalizes a template value.
 
 ## Sample
 
+Template
+
 ```html
 Hello <!--v render:rife.render.Capitalize:name/-->!
 ```
 
+Code
+
 ```java
 template.setAttribute("name", "john");
 ```
+
+Output
 
 ```plain
 Hello John!
