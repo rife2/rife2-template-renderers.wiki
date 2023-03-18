@@ -22,6 +22,7 @@ For example, to render the current UTC date and time:
 {{v render:rife.render.DateTimeIso}}
 tz=UTC
 {{/v}}
+```
 
 which would render something like:
 
