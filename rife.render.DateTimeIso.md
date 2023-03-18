@@ -1,4 +1,4 @@
-Return the current date and time in ISO 8601 format.
+Return the current date and time in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format.
 
 ## Usage
 
@@ -11,7 +11,9 @@ Return the current date and time in ISO 8601 format.
 
 ```plain
 2023-03-17T22:59:05-07:00
+2023-03-18T14:54:46+00:00
 ```
+
 ## Properties
 
 The [time zone ID](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/ZoneId.html) can be specified using the `tz` property. 
