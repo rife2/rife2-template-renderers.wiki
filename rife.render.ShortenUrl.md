@@ -22,11 +22,11 @@ Template
 Code
 
 ```java
-template.setValue("link", "https://example.com");
+template.setValue("link", "https://example.com/");
 ```
 
 Output
 
 ```html
-<a href="https://is.gd/AG3Hwv">https://example.com</a>
+<a href="https://is.gd/AG3Hwv">https://example.com/</a>
 ```
