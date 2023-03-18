@@ -22,18 +22,18 @@ You can also specify custom formatting using the following properties:
 
 ```plain
 {{v: render:rife.renader.Uptime}}
-year=Y-
-years=Y-
-month=M-
-months=M-
-week=W-
-weeks=W-
+year=YR-
+years=YRS-
+month=M0-
+months=MOS-
+week=WK-
+weeks=WKS-
 day=D-
 days=D-
 hour=H-
 hours=H-
-minute=M-
-minutes=M-
+minute=M
+minutes=M
 {{/v}}
 
  ```
@@ -41,7 +41,7 @@ minutes=M-
 which would render something like:
 
 ```plain
-17Y-2M-2W-1D-9H-33M
+17YRS-2MOS-1WK-1D-9H-33M
 ```
 
 ## Attribute
