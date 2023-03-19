@@ -35,13 +35,13 @@ You can also change the replacement marker as follows:
 ```html
 <!--v render:rife.render.Abbreviate:sample-->
 mark=…
-max=10
+max=8
 <!--/v-->
 ```
 
 which would output:
 
 ```html
-This is a…
+This is…
 ```
 
