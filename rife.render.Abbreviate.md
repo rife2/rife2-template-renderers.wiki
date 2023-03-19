@@ -25,7 +25,7 @@ template.setAttribute("sample", "This is a test.");
 
 Output
 ```
-This is a t...
+This is a...
 ```
 
 ## Properties
