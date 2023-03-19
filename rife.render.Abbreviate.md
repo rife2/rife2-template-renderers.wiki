@@ -33,7 +33,7 @@ This is a t...
 You can also change the replacement marker as follows:
 
 ```html
-<!--v render:rife.render.Abbreviate:foo-->
+<!--v render:rife.render.Abbreviate:sample-->
 mark=…
 max=10
 <!--/v-->
