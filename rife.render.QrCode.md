@@ -36,4 +36,16 @@ Output
 </svg>
 ```
 
+## Properties
+
+Use the `size` property to specify the height and width of the QR Code:
+
+```plain
+{{v render:rife.render.QrCode:sample}}
+size=200x200
+{{/v}}
+```
+
+The default size is `150x150`.
+
 
