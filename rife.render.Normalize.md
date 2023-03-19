@@ -1,4 +1,4 @@
-Normalizes a template value for inclusion in URL path.
+Normalizes a template value for inclusion in a URL path.
 
 ## Usage
 
