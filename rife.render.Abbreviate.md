@@ -1,4 +1,4 @@
-Abbreviate a template value ellipses.
+Abbreviate a template value with ellipses.
 
 ## Usage
 
