@@ -18,7 +18,7 @@ Template
 Code
 
 ```java
-template.setAttribute("sampe", "https://example.com/");
+template.setAttribute("sample", "https://example.com/");
 ```
 
 Output
