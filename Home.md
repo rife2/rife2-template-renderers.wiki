@@ -2,7 +2,7 @@
 
 ## Usage in Templates
 
-In RIFE2, template renders are used as follows:
+In RIFE2, template renderers are used as follows:
 
 ```plain
 <!--v render:rife.render.RendererName/-->
