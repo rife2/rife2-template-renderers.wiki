@@ -48,5 +48,4 @@ tz=UTC
 {{/v}}
 ```
 
-For a more in-dept look at value renderers, please read the [full documentation](https://github.com/rife2/rife2/wiki/Value-Renderers).
-
+For a more in-depth look at value renderers, please read the [full documentation](https://github.com/rife2/rife2/wiki/Value-Renderers).
