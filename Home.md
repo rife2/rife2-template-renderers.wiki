@@ -2,7 +2,7 @@
 
 ## Usage in Templates
 
-In RIFE2, template renderers are used as follows:
+In RIFE2, template [value renderers](https://github.com/rife2/rife2/wiki/Value-Renderers) are used as follows:
 
 ```plain
 <!--v render:rife.render.RendererName/-->
@@ -48,4 +48,5 @@ tz=UTC
 {{/v}}
 ```
 
+For a more in-dept look at value renderers, please read the [full documentation](https://github.com/rife2/rife2/wiki/Value-Renderers).
 
