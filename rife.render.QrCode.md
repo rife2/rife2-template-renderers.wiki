@@ -3,8 +3,8 @@ Generates an SVG QR Code for a template value using [goQR.me](https://goqr.me/).
 ## Usage
 
 ```plain
-<!--v render:rife.render.QrCode:valudId/-->
-{{v render:rife.render.QrCode:valudId/}}
+<!--v render:rife.render.QrCode:valudeId/-->
+{{v render:rife.render.QrCode:valudeId/}}
 ```
 
 ## Sample
