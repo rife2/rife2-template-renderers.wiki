@@ -1,5 +1,7 @@
 Most of the functionalities of this project's renderers are implemented in the [rife.render.RenderUtils](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html) class.
 
+## Methods
+
 | Method | Description |
 |:------|:------------|
 |[abbreviate](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#abbreviate(java.lang.String,int,java.lang.String)) | Abbreviates a String to the given length using a replacement marker |
@@ -17,6 +19,10 @@ Most of the functionalities of this project's renderers are implemented in the [
 |[swapCase](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#swapCase(java.lang.String)) | Swaps the case of a String |
 |[uptime](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#uptime(long,java.util.Properties)) | Returns the formatted server uptime |
 
+Additional encoding methods are provided directly by the [rife.tools.StringUtils](https://rife2.github.io/rife2/rife/tools/StringUtils.html) class
+
+## Formatters
+
 There are also date/time formatters for popular formats:
 
 | DateTimeFormatter | Description |
@@ -25,5 +31,3 @@ There are also date/time formatters for popular formats:
 |[ISO_8601_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_FORMATTER) | ISO 8601 date and time formatter |
 |[ISO_8601_TIME_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_TIME_FORMATTER) | ISO 8601 time formatter |
 |[RFC_2822_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#RFC_2822_FORMATTER) | RFC 2822 date and time formatter |
-
-Additional encoding methods are provided directly by the [rife.tools.StringUtils](https://rife2.github.io/rife2/rife/tools/StringUtils.html) class
