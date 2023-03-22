@@ -1,4 +1,4 @@
-Un-capitalizes a template value.
+Uncapitalizes a template value.
 
 ## Usage
 
