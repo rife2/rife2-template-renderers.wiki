@@ -29,8 +29,8 @@ There are also date/time formatters for popular formats:
 
 | DateTimeFormatter | Description |
 |:------------------|:------------|
-|[ISO_8601_DATE_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_DATE_FORMATTER) | ISO 8601 date formatter | 
-|[ISO_8601_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_FORMATTER) | ISO 8601 date and time formatter |
-|[ISO_8601_TIME_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_TIME_FORMATTER) | ISO 8601 time formatter |
-|[RFC_2822_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#RFC_2822_FORMATTER) | RFC 2822 date and time formatter |
-|[YEAR_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#YEAR_FORMATTER) | Year formatter |
+|[ISO_8601_DATE_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_DATE_FORMATTER) | [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date formatter | 
+|[ISO_8601_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_FORMATTER) | [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date and time formatter |
+|[ISO_8601_TIME_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_TIME_FORMATTER) | [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) time formatter |
+|[ISO_8601_YEAR_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_YEAR_FORMATTER) | [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) Year formatter |
+|[RFC_2822_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#RFC_2822_FORMATTER) | [RFC 2822](https://www.rfc-editor.org/rfc/rfc2822) date and time formatter |
