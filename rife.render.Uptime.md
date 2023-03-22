@@ -44,8 +44,18 @@ which would render something like:
 
 ## Attribute
  
-You can also specify the uptime via a template attribute:
+You can also specify the uptime in milliseconds via a template attribute:
 
 ```java
 template.setAttribute(Uptime.class.getName(), 120000L);
+```
+
+## Tip
+
+To include a `space` as the last character of a property use its Unicode value, for example:
+
+```plain
+{{v: render:rife.renader.Uptime}}
+year=\ year\u0020
+{{/v}}
 ```
