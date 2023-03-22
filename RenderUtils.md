@@ -6,6 +6,7 @@ Most of the functionalities of this project's renderers are implemented in the [
 |:------|:------------|
 |[abbreviate](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#abbreviate(java.lang.String,int,java.lang.String)) | Abbreviates a String to the given length using a replacement marker |
 |[beatTime](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#beatTime(java.time.ZonedDateTime)) | Returns the Swatch Internet (.beat) Time for the give date-time |
+|[capitalize](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#capitalize(java.lang.String)) | Capitalizes a String |
 |[enodeJs](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#encodeJs(java.lang.String)) | Encodes a String to JavaScript/ECMAScript |
 |[fetchUrl](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#fetchUrl(java.lang.String,java.lang.String)) | Fetches the content (body) of a URL |
 |[formatCreditCard](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#formatCreditCard(java.lang.String)) | Returns the last 4 digits a credit card number. The number must satisfy the Luhn algorithm. Non-digits are stripped from the number |
@@ -17,6 +18,7 @@ Most of the functionalities of this project's renderers are implemented in the [
 |[rot13](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#rot13(java.lang.String)) | Translates a String to/from ROT13 |
 |[shortenUrl](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#shortenUrl(java.lang.String)) | Shortens a URL using [is.gid](https://is.gd/). The URL string must a valid http or https URL |
 |[swapCase](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#swapCase(java.lang.String)) | Swaps the case of a String |
+|[uncapitalize](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#uncapitalize(java.lang.String)) | Un-capitalizes a String |
 |[uptime](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#uptime(long,java.util.Properties)) | Returns the formatted server uptime |
 
 Additional encoding methods are provided directly by the [rife.tools.StringUtils](https://rife2.github.io/rife2/rife/tools/StringUtils.html) class
@@ -31,3 +33,4 @@ There are also date/time formatters for popular formats:
 |[ISO_8601_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_FORMATTER) | ISO 8601 date and time formatter |
 |[ISO_8601_TIME_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#ISO_8601_TIME_FORMATTER) | ISO 8601 time formatter |
 |[RFC_2822_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#RFC_2822_FORMATTER) | RFC 2822 date and time formatter |
+|[YEAR_FORMATTER](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#YEAR_FORMATTER) | Year formatter |
