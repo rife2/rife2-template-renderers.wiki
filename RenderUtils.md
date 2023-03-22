@@ -18,7 +18,7 @@ Most of the functionalities of this project's renderers are implemented in the [
 |[rot13](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#rot13(java.lang.String)) | Translates a String to/from ROT13 |
 |[shortenUrl](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#shortenUrl(java.lang.String)) | Shortens a URL using [is.gid](https://is.gd/). The URL string must a valid http or https URL |
 |[swapCase](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#swapCase(java.lang.String)) | Swaps the case of a String |
-|[uncapitalize](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#uncapitalize(java.lang.String)) | Un-capitalizes a String |
+|[uncapitalize](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#uncapitalize(java.lang.String)) | Uncapitalizes a String |
 |[uptime](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#uptime(long,java.util.Properties)) | Returns the formatted server uptime |
 
 Additional encoding methods are provided directly by the [rife.tools.StringUtils](https://rife2.github.io/rife2/rife/tools/StringUtils.html) class
