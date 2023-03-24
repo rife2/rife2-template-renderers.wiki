@@ -14,7 +14,7 @@ or
 {{v render:rife.render.RendererName/}}
 ```
 
-To specify the value ID when applicable, use:
+To specify the value or attribute ID when applicable, use:
 
 ```plain
 <!--v render:rife.render.RendererName:valueId/-->
