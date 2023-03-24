@@ -20,6 +20,7 @@ Most of the functionalities of this project's renderers are implemented in the [
 |[swapCase](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#swapCase(java.lang.String)) | Swaps the case of a String |
 |[uncapitalize](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#uncapitalize(java.lang.String)) | Uncapitalizes a String |
 |[uptime](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#uptime(long,java.util.Properties)) | Returns the formatted server uptime |
+|[validateCreditCard](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#validateCreditCard(java.lang.String)) | Validates a credit card number using the Luhn algorithm |
 
 Additional encoding methods are provided directly by the [rife.tools.StringUtils](https://rife2.github.io/rife2/rife/tools/StringUtils.html) class
 
