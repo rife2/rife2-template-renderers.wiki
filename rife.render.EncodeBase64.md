@@ -29,3 +29,24 @@ Plain: The quick brown fox jumps over the lazy dog<br>
 Encoded: VGhlIHF1aWNrIGJyb3duIGZveCBqdW1wcyBvdmVyIHRoZSBsYXp5IGRvZw==
 ```
 
+## Properties
+
+By default, the rendered data is raw, not template encoded. If you need additional encoding, use the `encoding` property.
+
+For example, to encode the rendered data to HTML:
+
+```plain
+{{v render:rife.render.EncodeBase64:valueId}}
+encoding=html
+{{/v}}
+```
+
+The supported additional encoding types are:
+
+- `html`
+- `js`
+- `json`
+- `unicode`
+- `url`
+- `xml`
+
