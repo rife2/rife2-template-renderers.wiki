@@ -15,7 +15,7 @@ Renders the server uptime.
 ```
 
 ## Properties
- 
+
 You can also specify custom formatting using the following properties:
 
 ```plain
@@ -43,7 +43,7 @@ which would render something like:
 ```
 
 ## Attribute
- 
+
 You can also specify the uptime in milliseconds via a template attribute:
 
 ```java

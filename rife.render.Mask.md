@@ -44,4 +44,3 @@ which from the sample above would output:
 ```html
 Credit Card Number: 3743•••••••••••
 ```
-

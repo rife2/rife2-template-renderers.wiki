@@ -27,4 +27,3 @@ Output
 chapter & verse
 ```
 
-

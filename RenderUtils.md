@@ -3,7 +3,7 @@ Most of the functionalities of this project's renderers are implemented in the [
 ## Methods
 
 | Method | Description |
-|:------|:------------|
+|:-------|:-------------|
 |[abbreviate](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#abbreviate(java.lang.String,int,java.lang.String)) | Abbreviates a String to the given length using a replacement marker |
 |[beatTime](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#beatTime(java.time.ZonedDateTime)) | Returns the Swatch Internet (.beat) Time for the give date-time |
 |[enodeJs](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#encodeJs(java.lang.String)) | Encodes a String to JavaScript/ECMAScript |

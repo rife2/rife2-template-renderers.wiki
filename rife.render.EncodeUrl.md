@@ -47,4 +47,3 @@ The supported additional encoding types are:
 - `unicode`
 - `url`
 - `xml`
-

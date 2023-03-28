@@ -24,6 +24,7 @@ template.setAttribute("sample", "This is a test.");
 ```
 
 Output
+
 ```
 This is a...
 ```
@@ -44,4 +45,3 @@ which would output:
 ```html
 This is…
 ```
-

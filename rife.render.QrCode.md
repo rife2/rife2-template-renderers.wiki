@@ -47,5 +47,3 @@ size=200x200
 ```
 
 The default size is `150x150`.
-
-

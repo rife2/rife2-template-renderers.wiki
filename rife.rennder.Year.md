@@ -8,4 +8,7 @@ Renders the current year.
 ```
 
 ## Sample
+
+```plain
 2023
+```
