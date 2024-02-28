@@ -15,7 +15,7 @@ Most of the functionalities of this project's renderers are implemented in the [
 |[plural](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#plural(long,java.lang.String,java.lang.String)) | Returns the plural form of a word, if count > 1 |
 |[qrCode](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#qrCode(java.lang.String,java.lang.String)) | Generates an SVG QR Code from the given String using [goQR.me](https://goqr.me/) |
 |[rot13](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#rot13(java.lang.String)) | Translates a String to/from ROT13 |
-|[shortenUrl](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#shortenUrl(java.lang.String)) | Shortens a URL using [is.gid](https://is.gd/). The URL string must be a valid http or https URL |
+|[shortenUrl](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#shortenUrl(java.lang.String)) | Shortens a URL using [is.gd](https://is.gd/). The URL string must be a valid http or https URL |
 |[swapCase](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#swapCase(java.lang.String)) | Swaps the case of a String |
 |[uptime](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#uptime(long,java.util.Properties)) | Returns the formatted server uptime |
 |[validateCreditCard](https://rife2.github.io/rife2-template-renderers/rife/render/RenderUtils.html#validateCreditCard(java.lang.String)) | Validates a credit card number using the Luhn algorithm |
